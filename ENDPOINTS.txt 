@@ -1,0 +1,47 @@
+API – Evidencia GA7-220501096-AA5-EV02
+Autora: Rossana Mejía
+
+---------------------------------------
+1. Registro de usuario
+---------------------------------------
+Método: POST
+URL: http://localhost:3000/register
+Body (JSON):
+{
+  "username": "prueba",
+  "password": "12345"
+}
+Respuesta esperada:
+{
+  "message": "Usuario registrado exitosamente"
+}
+
+---------------------------------------
+2. Inicio de sesión
+---------------------------------------
+Método: POST
+URL: http://localhost:3000/login
+Body (JSON):
+{
+  "username": "prueba",
+  "password": "12345"
+}
+Respuesta esperada:
+{
+  "message": "Autenticación satisfactoria ✅"
+}
+
+---------------------------------------
+3. Error en login (ejemplo)
+---------------------------------------
+Método: POST
+URL: http://localhost:3000/login
+Body (JSON):
+{
+  "username": "prueba",
+  "password": "incorrecta"
+}
+Respuesta esperada:
+{
+  "message": "Error en la autenticación ❌"
+}
